@@ -1,0 +1,11 @@
+{
+    "name": "Mi Taller",
+    "short_name": "Taller",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ec4899",
+    "theme_color": "#ec4899",
+    "icons": [
+        { "src": "/icon.png", "sizes": "512x512", "type": "image/png" }
+    ]
+}
